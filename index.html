@@ -4,6 +4,7 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- CHANGED: Title said "My Work — Your Name" on the home page. Updated to match this page and her name. -->
   <title>Home — Hannah F</title>
   <link rel="stylesheet" href="css/style.css">
@@ -12,18 +13,24 @@
 <body>
   <!-- CHANGED: The <header> was placed outside <body>, which is invalid HTML. Moved it inside <body>. -->
   <header>
+    <!-- CHANGED: Added a "Maze Game" link to the navigation bar so every page can reach the game. -->
     <nav>
       <!-- CHANGED: Links are lowercase so they work on GitHub Pages (which is case-sensitive). See note about renaming Index.html to index.html. -->
-      <a href="index.html">Home</a>
+      <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About Me</a>
       <a href="work.html">My Work</a>
+      <a href="maze-game/index.html">Maze Game</a>
     </nav>
   </header>
 
-  <h1>Hannah F</h1>
-  <!-- CHANGED: Alt text was the template placeholder "Describe your avatar here". Replaced with a real description. -->
-  <img src="images/avatar.png" alt="Hannah F's avatar">
-  <p>Respawn Ready: Sleep is optional. Super trust worthy and enthusiastic.</p>
-  <p>My name is Hannah. I also do swimming for chena swim club and for 3 years. The studio I work for is game development.</p>
+  <!-- CHANGED: Wrapped the page content in <main> so the shared card style in style.css applies. -->
+  <main>
+    <h1>Hannah F</h1>
+    <!-- CHANGED: Alt text was the template placeholder "Describe your avatar here". Replaced with a real description. -->
+    <img class="avatar" src="images/avatar.png" alt="Hannah F's avatar">
+    <p>Respawn Ready: Sleep is optional. Super trust worthy and enthusiastic.</p>
+    <!-- CHANGED: Commented out the swim club name (it identifies where she trains). The rest of the sentence is kept. -->
+    <p>My name is Hannah. I also do swimming <!-- for chena swim club --> for 3 years. The studio I work for is game development.</p>
+  </main>
 </body>
 </html>

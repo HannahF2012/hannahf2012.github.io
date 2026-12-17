@@ -3,83 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TEMPLATE: copy this file to your_game/index.html, then replace every YOUR_GAME and [Your name] -->
-  <title>Maze Game - Hannah and Seb</title>
-  <meta name="description" content="One sentence about yo game.">
-  <!-- This path works once the file is in your_game/ -->
+  <!-- CHANGED: Removed the TEMPLATE instructions and the YOUR_GAME / [Your name] placeholders. -->
+  <title>Maze Game — Hannah and Seb</title>
+  <!-- CHANGED: Description was the template placeholder "One sentence about yo game." -->
+  <meta name="description" content="Maze Game, a maze explorer game by Hannah and Seb.">
+  <!-- This path works because this file is in the maze-game/ folder -->
   <link rel="stylesheet" href="../css/style.css">
-  <style>
-    /* Project page additions. Students can change these or delete them. */
-    main img { max-width: 100%; border-radius: 12px; border: none; }
-    .game-embed {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 1820 / 1024;   /* change to your game's width / height */
-      min-height: 300px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--card);
-    }
-    .button {
-      display: inline-block;
-      font-family: var(--mono);
-      font-weight: bold;
-      background: var(--accent);
-      color: var(--on-accent);
-      padding: 10px 18px;
-      border-radius: 8px;
-      text-decoration: none;
-      margin-right: 8px;
-    }
-  </style>
 </head>
 <body>
-  <input type="checkbox" id="dark-mode-toggle">
-  <label for="dark-mode-toggle">🌙 Dark mode</label>
+  <!-- CHANGED: Hidden the dark-mode checkbox and styled its label as a floating button (the CSS is in style.css now). -->
+  <input type="checkbox" id="dark-mode-toggle" class="visually-hidden">
+  <label for="dark-mode-toggle" class="dark-toggle">🌙 Dark mode</label>
 
   <header>
-    <h1>Maze Game</h1>
+    <!-- CHANGED: Moved the title out of the header so the navigation bar matches the other pages. -->
     <nav>
       <a href="../index.html">Home</a>
       <a href="../about.html">About Me</a>
-      <a href="../work.html" aria-current="page">My Work</a>
+      <a href="../work.html">My Work</a>
+      <a href="index.html" aria-current="page">Maze Game</a>
     </nav>
   </header>
 
   <main>
+    <h1>Maze Game</h1>
+
     <section class="card">
       <h2>About</h2>
-      <p>My game is a maze explorar game, make your way through without dieng and collect coins. Obstacles are all around you dont look back.</p>
+      <!-- CHANGED: Spelling fixed ("explorar" to "explorer", "dieng" to "dying", "yo" to "your", "dont" to "don't"). -->
+      <p>My game is a maze explorer game, make your way through without dying and collect coins. Obstacles are all around you, don't look back.</p>
     </section>
 
     <section class="card">
       <h2>Team Credits</h2>
       <ul>
-        <li>Designer: Seb</div></li>
-        <li>Programmer: Hannah </li>
-        <li>Art: Hannah and seb</li>
+        <!-- CHANGED: Removed a stray </div> inside the first list item. Names are unchanged. -->
+        <li>Designer: Seb</li>
+        <li>Programmer: Hannah</li>
+        <li>Art: Hannah and Seb</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>Gameplay</h2>
-      <img src="/images/game_poster.png" alt="">
-      </p>
+      <!-- CHANGED: Added alt text to the poster image and removed a stray </p>. -->
+      <img src="/images/game_poster.png" alt="Maze Game poster artwork">
     </section>
 
     <section class="card">
       <h2>Trailer</h2>
-      <!-- Add your trailer here. For a YouTube trailer, use the embed link:-->
-      <video width="100%" height="400" src="/maze-game/images/Maze_escape.mp4" title="Hannahs_GAME trailer" controls></video>
-      <p class="hint"></p>
+      <!-- CHANGED: Removed the leftover YouTube comment and the empty <p class="hint"></p>. Video title was "Hannahs_GAME trailer". -->
+      <video width="100%" height="400" src="/maze-game/images/Maze_escape.mp4" title="Maze Game trailer" controls></video>
     </section>
 
     <section class="card">
       <h2>Play now</h2>
-      <iframe class="game-embed" src="/maze-game/game/index.html" title="YOUR_GAME game" allowfullscreen></iframe>
+      <!-- CHANGED: iframe title was "YOUR_GAME game". Added rel="noopener" to the new-tab link. -->
+      <iframe class="game-embed" src="/maze-game/game/index.html" title="Maze Game" allowfullscreen></iframe>
       <p>
-        <a class="button" href="./game/index.html" target="_blank">Play in a new tab</a>
-        
+        <a class="button" href="./game/index.html" target="_blank" rel="noopener">Play in a new tab</a>
       </p>
     </section>
 
@@ -87,7 +69,8 @@
   </main>
 
   <footer>
-    <p>© 2026 [Your name] · Built with HTML, CSS amp; JS</p>
+    <!-- CHANGED: "[Your name]" placeholder filled in and "amp;" fixed to "&amp;" -->
+    <p>© 2026 Hannah F · Built with HTML, CSS &amp; JS</p>
   </footer>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"890e296de4ab443083747c565b7457a5","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>

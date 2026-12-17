@@ -3,57 +3,64 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- CHANGED: There were two different titles ("About Me - Hannah" and "About me- Hannah"). Kept one. -->
   <title>About Me — Hannah</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+  <!-- CHANGED: Added a "Maze Game" link to the navigation bar. -->
   <header>
     <nav>
-      <!-- CHANGED: Nav was broken on this page. Restored the same three links used on the other pages. -->
+      <!-- CHANGED: Nav was broken on this page. Restored the same links used on the other pages. -->
       <a href="index.html">Home</a>
-      <a href="about.html">About Me</a>
+      <a href="about.html" aria-current="page">About Me</a>
       <a href="work.html">My Work</a>
+      <a href="maze-game/index.html">Maze Game</a>
     </nav>
   </header>
 
-  <h1>About Me — Hannah</h1>
+  <!-- CHANGED: Wrapped the page content in <main> so the shared card style applies. -->
+  <main>
+    <h1>About Me — Hannah</h1>
 
-  <h2>My Story</h2>
-  <!-- CHANGED: Fixed spelling ("sutherland" to "Sutherland", "i" to "I", "Ive" to "I've"). -->
-  <p>I am a student at Sutherland Secondary and I have a little 9 year old brother. Since I was 2, I've been swimming.</p>
+    <h2>My Story</h2>
+    <!-- CHANGED: Fixed spelling ("sutherland" to "Sutherland", "i" to "I", "Ive" to "I've"). -->
+    <!-- CHANGED: Commented out the school name and her brother's age (personal info). -->
+    <p>I am a student at <!-- Sutherland Secondary --> and I have a little <!-- 9 year old --> brother. Since I was 2, I've been swimming.</p>
 
-  <h2>A Few Things I'm Into</h2>
-  <ul>
-    <li>Taking care of animals and kids</li>
-    <li>Swimming and volleyball</li>
-    <li>Baking cookies and brownies</li>
-  </ul>
+    <h2>A Few Things I'm Into</h2>
+    <ul>
+      <li>Taking care of animals and kids</li>
+      <li>Swimming and volleyball</li>
+      <li>Baking cookies and brownies</li>
+    </ul>
 
-  <h2>20 Questions About Me</h2>
-  <!-- CHANGED: The original paragraph had unclosed/extra tags (</p> twice and an unclosed <p>). Rebuilt it as one paragraph. Spelling fixed in several answers, and the duplicate "Birth Month" line at the end was removed (it already appears as answer 2). -->
-  <p>1. I would like for people to call me Hannah/Hannah banana.
-    <!-- CHANGED: Comment out personal information
-    <br>2. Birth Month: November 5th (Scorpio) -->
-    <br>3. My favorite subject after ICT9 is Science and gym
-    <br>4. I spend most of my time baking and cooking
-    <br>5. My favorite video game right now is Roblox.
-    <br>6. The sport I do is swimming
-    <br>7. I'm proud of the fact that I'm not afraid to speak in crowds and talk to strangers
-    <br>8. My favorite food is sushi or carbonara pasta
-    <br>9. The superpower I would like to have would be to stop time or to go back in time.
-    <br>10. The food combination I really like is apples with lemon juice.
-    <br>11. I like dogs over cats, but my favorite is capybaras or sharks.
-    <br>12. A goal I have for this course is to get a good grade in this class and improve my coding
-    <br>13. I'm very good at making smoothies that taste amazing.
-    <br>14. If I could visit somewhere I would visit Italy or Greece
-    <br>15. My favorite season is summer due to it being very warm, and being able to go in the ocean.
-    <br>16. A fun fact about me is that I'm very flexible and able to do some beginner moves.
-    <br>17. Night owl
-    <br>18. I like to spend the weekend cleaning out my things and relaxing.
-    <br>19. A show I would recommend is Gilmore Girls and Chicago Med.
-    <br>20. I would like to build a decent website and games.
-  </p>
+    <h2>20 Questions About Me</h2>
+    <!-- CHANGED: The original paragraph had unclosed/extra tags (</p> twice and an unclosed <p>). Rebuilt it as one paragraph. Spelling fixed in several answers, and the duplicate "Birth Month" line at the end was removed (it already appears as answer 2). -->
+    <p>1. I would like for people to call me Hannah/Hannah banana.
+      <!-- CHANGED: Comment out personal information
+      <br>2. Birth Month: November 5th (Scorpio) -->
+      <br>3. My favorite subject after ICT9 is Science and gym
+      <br>4. I spend most of my time baking and cooking
+      <br>5. My favorite video game right now is Roblox.
+      <br>6. The sport I do is swimming
+      <br>7. I'm proud of the fact that I'm not afraid to speak in crowds and talk to strangers
+      <br>8. My favorite food is sushi or carbonara pasta
+      <br>9. The superpower I would like to have would be to stop time or to go back in time.
+      <br>10. The food combination I really like is apples with lemon juice.
+      <br>11. I like dogs over cats, but my favorite is capybaras or sharks.
+      <br>12. A goal I have for this course is to get a good grade in this class and improve my coding
+      <br>13. I'm very good at making smoothies that taste amazing.
+      <br>14. If I could visit somewhere I would visit Italy or Greece
+      <br>15. My favorite season is summer due to it being very warm, and being able to go in the ocean.
+      <br>16. A fun fact about me is that I'm very flexible and able to do some beginner moves.
+      <br>17. Night owl
+      <br>18. I like to spend the weekend cleaning out my things and relaxing.
+      <br>19. A show I would recommend is Gilmore Girls and Chicago Med.
+      <br>20. I would like to build a decent website and games.
+    </p>
+  </main>
 </body>
 </html>

@@ -1,4 +1,37 @@
 
+/* CHANGED: Added CSS variables, card, button, footer, dark-mode and small-screen rules used by the
+   pages (the maze game page used var(--line), var(--card), etc. but they were never defined).
+   All of Hannah's original rules are kept. */
+
+/* ---------- Colours and sizes ---------- */
+:root {
+    --line: #5a4f57;
+    --card: #ffffff;
+    --accent: #7a3e6a;
+    --on-accent: #ffffff;
+    --radius: 12px;
+    --mono: ui-monospace, Consolas, "Courier New", monospace;
+}
+
+/* CHANGED: Dark mode, switched on by the 🌙 toggle on the Maze Game page */
+body:has(#dark-mode-toggle:checked) {
+    --line: #4a4150;
+    --card: #2c2631;
+    --accent: #d9a6c8;
+    --on-accent: #1d1a22;
+    background-color: #1d1a22;
+    color: #f3ecef;
+}
+
+/* ---------- Base ---------- */
+/* CHANGED: Added a readable font stack and margin reset */
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    background-color: antiquewhite;
+}
+
 /* Main title */
 h1 {
     font-size: 45px;
@@ -30,10 +63,27 @@ main {
     padding: 25px;
     background-color: #beb0b8;
     border-radius: 25px;
-    box-shadow: 0 5px 15px #000000;}
+    box-shadow: 0 5px 15px #000000;
+}
 
-body {
-    background-color: antiquewhite;
+/* CHANGED: Images and avatar. The avatar is round and centred. */
+img {
+    max-width: 100%;
+}
+
+main img {
+    border-radius: 12px;
+    border: none;
+}
+
+main img.avatar {
+    display: block;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--line);
 }
 
 nav {
@@ -52,4 +102,119 @@ nav a {
 /* CHANGED: Added the missing semicolon after "pink" and removed stray blank lines. */
 nav a:hover {
   color: pink;
+}
+
+/* CHANGED: Highlight the page the visitor is on */
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+/* ---------- Cards, buttons and footer (used by the Maze Game page) ---------- */
+/* CHANGED: added */
+.card {
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin: 0 0 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card h2:first-child {
+    margin-top: 0;
+}
+
+.hint {
+    color: var(--line);
+    font-style: italic;
+}
+
+.game-embed {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1820 / 1024;
+    min-height: 300px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--card);
+}
+
+.button {
+    display: inline-block;
+    font-family: var(--mono);
+    font-weight: bold;
+    background: var(--accent);
+    color: var(--on-accent);
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+/* The dark-mode checkbox is hidden; its label becomes a floating button */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.dark-toggle {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 20;
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+#dark-mode-toggle:focus-visible + .dark-toggle {
+    outline: 3px solid var(--accent);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 24px;
+    color: var(--line);
+}
+
+/* CHANGED: dark-mode colours for the parts that have their own background */
+body:has(#dark-mode-toggle:checked) main,
+body:has(#dark-mode-toggle:checked) ul {
+    background-color: #2c2631;
+    color: #f3ecef;
+}
+
+body:has(#dark-mode-toggle:checked) nav {
+    background-color: #111111;
+}
+
+/* ---------- Small screens ---------- */
+/* CHANGED: added */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    main {
+        margin: 16px;
+        padding: 16px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
 }

@@ -4,6 +4,7 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- CHANGED: Title said "Your Name". Updated to her name. -->
   <title>My Work — Hannah F</title>
   <!-- CHANGED: This meta tag was after </html>, where browsers ignore it. Moved it into <head> as a proper description. -->
@@ -12,22 +13,29 @@
 </head>
 
 <body>
+  <!-- CHANGED: Added a "Maze Game" link to the navigation bar. -->
   <header>
     <nav>
       <!-- CHANGED: Links are lowercase to match the file names on GitHub Pages. -->
       <a href="index.html">Home</a>
       <a href="about.html">About Me</a>
-      <a href="work.html">My Work</a>
+      <a href="work.html" aria-current="page">My Work</a>
+      <a href="maze-game/index.html">Maze Game</a>
     </nav>
   </header>
 
-  <h1>My Work</h1>
-  <p>Here's what I'm hoping to build this year: Making a good website and a game.</p>
-  <!-- CHANGED: The list items were not closed properly and the "Being proficient in typing" item was outside any <li>. Each item is now its own list entry. Spelling fixed ("proficent" to "proficient"). -->
-  <ul>
-    <li>Editing games</li>
-    <li>Being able to control and make websites</li>
-    <li>Being proficient in typing</li>
-  </ul>
+  <!-- CHANGED: Wrapped the page content in <main> so the shared card style applies. -->
+  <main>
+    <h1>My Work</h1>
+    <p>Here's what I'm hoping to build this year: Making a good website and a game.</p>
+    <!-- CHANGED: The list items were not closed properly and the "Being proficient in typing" item was outside any <li>. Each item is now its own list entry. Spelling fixed ("proficent" to "proficient"). -->
+    <ul>
+      <li>Editing games</li>
+      <li>Being able to control and make websites</li>
+      <li>Being proficient in typing</li>
+    </ul>
+    <!-- CHANGED: Added a link to the Maze Game project page, which was not linked from this page. -->
+    <p>My game so far: <a href="maze-game/index.html">Maze Game</a></p>
+  </main>
 </body>
 </html>
